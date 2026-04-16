@@ -9,7 +9,6 @@ struct List {
 
 List* head = nullptr;
 
-// ===== SAFE INPUT =====
 int safeInput() {
     int value;
     while (!(cin >> value)) {
@@ -20,7 +19,6 @@ int safeInput() {
     return value;
 }
 
-// ===== ADD FUNCTIONS =====
 
 void addBegin(int value) {
     List* temp = new List;
@@ -83,7 +81,6 @@ void addByKey(int key, int value) {
     cur->next = temp;
 }
 
-// ===== REMOVE FUNCTIONS =====
 
 void removeBegin() {
     if (head == nullptr) {
@@ -143,7 +140,6 @@ void removeByKey(int key) {
     delete temp;
 }
 
-// ===== OUTPUT =====
 
 void showList() {
     if (head == nullptr) {
@@ -161,7 +157,6 @@ void showList() {
     cout << endl;
 }
 
-// ===== CLEAN MEMORY =====
 
 void freeList() {
     while (head != nullptr) {
@@ -171,7 +166,6 @@ void freeList() {
     }
 }
 
-// ===== MENU =====
 
 void menu() {
     cout << "\n===== MENU =====\n";
@@ -188,7 +182,6 @@ void menu() {
     cout << "Choice: ";
 }
 
-// ===== MAIN =====
 
 int main() {
     int choice;
